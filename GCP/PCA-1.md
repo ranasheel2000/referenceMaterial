@@ -1,31 +1,22 @@
-GOOGLE CLOUD PROFESSIONAL CLOUD ARCHITECT
-Complete Practice Questions & Answer Key
-WEEK 2 – QUESTIONS AND ANSWERS
-
 Q1. In which cloud operating model is a customer responsible for maintaining the Operating System?
-
 A. CaaS
 B. PaaS
 C. IaaS
 D. SaaS
 
 Correct Answer: C. IaaS
-
 Explanation: In Infrastructure as a Service, customers manage the operating system, applications and configurations.
 
 Q2. If a cloud customer wants a fully operational environment with very little maintenance or administration necessary, which cloud service model would probably be best?
-
 A. IaaS
 B. PaaS
 C. SaaS
 D. Hybrid
 
 Correct Answer: C. SaaS
-
 Explanation: Software as a Service provides ready-to-use applications managed by the provider.
 
 Q3. What are examples of global GCP resources? (Choose two)
-
 A. Global Persistent Disks
 B. Subnets
 C. Some Load Balancers
@@ -35,11 +26,9 @@ F. VPCs
 G. Anthos GKE Clusters
 
 Correct Answers: C. Some Load Balancers and F. VPCs
-
 Explanation: VPC networks are global resources. Certain load balancers are also global.
 
 Q4. What are examples of regional GCP resources? (Choose three)
-
 A. GCE Instances
 B. IP Address
 C. All Persistent Disks
@@ -48,29 +37,24 @@ E. Regional MIGs
 F. Zonal GKE clusters
 
 Correct Answers: B. Regional IP Address, D. Regional Persistent Disks and E. Regional MIGs
-
 Explanation: Regional resources are associated with a particular Google Cloud region.
 
 Q5. A Virtual Private Cloud subnet is?
-
 A. Multi-regional
 B. Global
 C. Regional
 D. Zonal
 
 Correct Answer: C. Regional
-
 Explanation: VPC networks are global, but their subnets are regional.
 
 Q6. In Google Cloud, what is the minimum number of IPs that a VM can have?
-
 A. One: Only an internal IP address
 B. Two: One internal and one external IP address
 C. No IP address is required
 D. Three: One internal, one external and one alias IP address
 
 Correct Answer: A. One: Only an internal IP address
-
 Explanation: A VM can operate with an internal IP address only. An external IP is optional.
 
 Q7. You would like to deploy a GCE instance with a GPU attached in your local region, but Cloud Console says this option is not available. How do you deploy such a VM?
@@ -327,3 +311,57 @@ Correct Answer: D. Cloud Monitoring
 Explanation: Cloud Monitoring supports metrics-based alerting policies.
 
 **Q30. What is the default behavior for Cloud Logging Default and Required buckets?
+A. Require Monitoring Agent
+B. Require Premium tier
+C. Must be manually provisioned
+D. Automatically created and begin ingesting logs
+
+Correct Answer: D
+
+Explanation: Google Cloud automatically provisions the default logging buckets for projects.
+
+Q31. How are the _Default and _Required log buckets provisioned?
+
+A. After the first VM is deployed
+B. After manually enabling Logging API
+C. Automatically by Google Cloud when the project is created
+D. Must be manually created
+
+Correct Answer: C
+
+Explanation: These buckets are automatically provisioned as part of project logging setup.
+
+Q32. What is required to collect system-level metrics such as disk I/O and network traffic from a Compute Engine VM?
+
+A. Enable Cloud Trace API
+B. Install and configure Ops Agent
+C. Configure VPC Flow Logs
+D. Link BigQuery dataset
+
+Correct Answer: B. Install and configure Ops Agent
+
+Explanation: Ops Agent collects VM system metrics and logs.
+
+Q33. A GKE application has both fault-tolerant and critical workloads. How should you configure the cluster to optimize costs?
+
+A. One standard node pool and label fault-tolerant deployments
+B. One Spot node pool and label critical deployments
+C. Both Spot and standard pools, with critical workloads on Spot
+D. Both Spot and standard pools, with critical workloads on standard and fault-tolerant workloads on Spot
+
+Correct Answer: D
+
+Explanation: Critical workloads should run on standard VMs. Interruptible workloads can use Spot VMs.
+
+Q34. A monthly batch job takes 30 hours, can run offline and must restart from the beginning if interrupted. What is the lowest-cost migration option?
+
+A. Compute Engine Preemptible VM
+B. GKE with Preemptible nodes
+C. Regular Compute Engine VM
+D. MIG with autoscaling based on CPU
+
+Correct Answer: A. Compute Engine Spot VM (formerly Preemptible VM)
+
+Explanation: Spot VMs are suitable for fault-tolerant batch jobs that can tolerate interruption and restart.
+
+
